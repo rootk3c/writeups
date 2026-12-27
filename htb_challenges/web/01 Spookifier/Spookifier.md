@@ -352,7 +352,7 @@ Let us look at each function right here.
 
 Still out of curiosity, I tried to XSS injection right here.
 
-![[Pasted image 20260128154758.png]]
+![](_attachments/images/Pasted%20image%2020260128154758.png)
 
 We could see our reflected xss worked here.
 
