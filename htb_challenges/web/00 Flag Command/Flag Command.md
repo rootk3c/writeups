@@ -2,7 +2,7 @@
 
 Let us start by looking into the network tab for all the traffic that is incoming/outgoing.
 
-![](_attachments/Pasted%20image%2020260128134729.png)
+![](_attachments/images/Pasted%20image%2020260128134729.png)
 
 #### File Structure : 
 
@@ -711,7 +711,7 @@ On the main.js line 47 we could see the piece of code that drives us to this con
 
 Let us take a look:
 
-![](_attachments/Pasted%20image%2020260128151710.png)]]
+![](_attachments/images/Pasted%20image%2020260128151710.png)
 
 We got the flag.
 
